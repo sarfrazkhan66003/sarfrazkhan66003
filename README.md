@@ -1,5 +1,5 @@
 # 💫 About Me:
-I’m an enthusiastic Data Analyst and aspiring Data Engineer currently pursuing B.Tech in AI & Data Science. I have hands-on experience in Python, SQL, Power BI, and building machine learning models and dashboards. During my internship at TechSimPlus Learning, I worked on data preprocessing, feature engineering, and image processing using OpenCV. I’ve built high-impact projects like a CNN-based digit recognizer and Power BI dashboards for healthcare and sales analytics. I’m certified in Python, SQL, Power BI, and Excel, and I’m looking for internship opportunities where I can apply my skills and grow in the field of data.
+I’m an enthusiastic Data Analyst and aspiring Data Engineer completed B.Tech in AI & Data Science. I have hands-on experience in Python, SQL, Power BI, and building machine learning models and dashboards. During my internship at TechSimPlus Learning, I worked on data preprocessing, feature engineering, and image processing using OpenCV. I’ve built high-impact projects like a CNN-based digit recognizer and Power BI dashboards for healthcare and sales analytics. I’m certified in Python, SQL, Power BI, and Excel, and I’m looking for internship opportunities where I can apply my skills and grow in the field of data.
 
 
 ## 🌐 Socials:
