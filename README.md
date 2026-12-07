@@ -5,8 +5,6 @@
 
 Healthcare AI • Computer Vision  • Medical Imaging • Research & Development
 
-## About Me
-
 I am a Data Scientist and AI Engineer with a B.Tech in Artificial Intelligence & Data Science, currently working at the RCDS Innovation & Incubation Centre, Rishiraj College of Dental Sciences & Research Centre.
 My expertise spans Artificial Intelligence, Machine Learning, Deep Learning, Computer Vision, Natural Language Processing, Large Language Models (LLMs), and Retrieval-Augmented Generation (RAG).
 I specialize in developing AI-powered applications, end-to-end machine learning pipelines, medical image classification systems, object detection models, and intelligent data-driven solutions.
